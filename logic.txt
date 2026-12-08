@@ -1,0 +1,9 @@
+Algseis: 16 ruutu, kaks numbrit 2, skoor 0.
+ArrowLeft: OK
+ArrowRight: OK
+ArrowUp: OK
+ArrowDown: OK
+Sama rea 2 + 2: ruudus 4, skoor 4.
+BUG-001 enne: [2,4,8,2,2,16,32,64,16,32,64,128,64,128,0,256]; skoor 0
+BUG-001 pärast: [2,4,8,4,16,32,64,0,16,32,64,128,64,128,256,2]; skoor 4
+BUG-001: kinnitatud JavaScripti loogikakontrollis.
